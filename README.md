@@ -21,6 +21,7 @@
 - clip-probe test MSE (speed, yaw rate; std units): **0.5648** (reference: 0.6285)
 - Training loss, first 10 % -> last 10 % of steps: 1.97764 -> 1.82855
 - Re-check with 3x training steps: **pass** - clip-probe test MSE (speed, yaw rate; std units) = 0.5924 (reference 0.6285)
+- Re-check with 10x training steps: **pass** - clip-probe test MSE (speed, yaw rate; std units) = 0.5331 (reference 0.6285)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
